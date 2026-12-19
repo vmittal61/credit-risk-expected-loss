@@ -1,0 +1,63 @@
+{
+  "total_loans": 6000,
+  "monthly_panel_rows": 128411,
+  "train_loans": 4536,
+  "oot_loans": 1464,
+  "overall_default_12m_pct": 18.27,
+  "oot_default_12m_pct": 21.24,
+  "selected_features": [
+    "bureau_score",
+    "product",
+    "loan_amount_inr",
+    "tenure_months",
+    "foir",
+    "dpd_history_max_12m",
+    "prior_enquiries_6m",
+    "employment_type",
+    "ltv",
+    "age_years"
+  ],
+  "woe_scorecard_train": {
+    "roc_auc": 0.7825,
+    "gini": 0.565,
+    "ks": 0.4453,
+    "ks_threshold": 0.1639,
+    "pr_auc": 0.4382,
+    "brier": 0.11957,
+    "mean_pred_pd": 0.173,
+    "actual_default_rate": 0.1731
+  },
+  "woe_scorecard_oot": {
+    "roc_auc": 0.7551,
+    "gini": 0.5102,
+    "ks": 0.3984,
+    "ks_threshold": 0.1909,
+    "pr_auc": 0.4755,
+    "brier": 0.14243,
+    "mean_pred_pd": 0.1735,
+    "actual_default_rate": 0.2124
+  },
+  "histgbm_benchmark_oot": {
+    "roc_auc": 0.7529,
+    "gini": 0.5058,
+    "ks": 0.3925,
+    "ks_threshold": 0.167,
+    "pr_auc": 0.4786,
+    "brier": 0.14273,
+    "mean_pred_pd": 0.1725,
+    "actual_default_rate": 0.2124
+  },
+  "score_psi_train_vs_oot": 0.012,
+  "oot_ead_cr": 117.88,
+  "oot_predicted_12m_el_lakh": 537.79,
+  "oot_realized_loss_lakh": 708.8,
+  "oot_el_vs_realized_ratio": 0.759,
+  "oot_ifrs9_ecl_lakh": 1264.78,
+  "sample_high_risk_loan": "LN104984",
+  "sample_high_risk_score": 451,
+  "sample_reason_codes": [
+    "bureau_score (+1.07 log-odds)",
+    "prior_enquiries_6m (+0.63 log-odds)",
+    "dpd_history_max_12m (+0.38 log-odds)"
+  ]
+}
