@@ -1,0 +1,12 @@
+feature,iv,predictive_power,selected
+bureau_score,0.5432,Strong,True
+product,0.1515,Medium,True
+loan_amount_inr,0.1331,Medium,True
+tenure_months,0.1234,Medium,True
+foir,0.1163,Medium,True
+dpd_history_max_12m,0.0866,Weak,True
+prior_enquiries_6m,0.0544,Weak,True
+employment_type,0.0514,Weak,True
+ltv,0.0355,Weak,True
+age_years,0.0206,Weak,True
+city_tier,0.0085,Unpredictive,False
