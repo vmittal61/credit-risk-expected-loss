@@ -1,0 +1,4 @@
+ifrs9_stage,loans,ead_cr,ecl_lakh
+Stage 1 (Performing),537,56.95,90.36
+Stage 2 (SICR),616,44.03,490.72
+Stage 3 (Default),311,16.91,683.7
