@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Raw generated large files (keep reports/figures & summary CSVs reproducible)
+data/*.csv
+data/*.duckdb
+data/*.parquet
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
