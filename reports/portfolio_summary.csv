@@ -1,0 +1,5 @@
+product,loan_count,total_disbursed_cr,avg_bureau_score,avg_foir,avg_ltv,default_12m_pct,avg_realized_lgd_pct,invalid_amt_rows,null_bureau_rows
+Home Loan,1056,401.59,722.8,0.356,0.673,8.71,23.13,0,0
+Auto Loan,1421,122.22,723.2,0.359,0.75,14.92,40.38,0,0
+Personal Loan,2110,72.79,724.4,0.359,0.0,22.51,71.79,0,0
+Two-Wheeler,1413,13.52,721.9,0.362,0.785,22.43,51.74,0,0
