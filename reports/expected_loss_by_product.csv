@@ -1,0 +1,5 @@
+product,loans,ead_cr,actual_default_pct,avg_pred_pd_pct,avg_pred_lgd_pct,predicted_el_lakh,realized_loss_lakh,ifrs9_ecl_lakh
+Personal Loan,532,15.62,24.81,20.95,71.73,241.37,287.15,529.02
+Auto Loan,354,26.17,18.93,13.88,40.26,140.59,199.99,354.13
+Home Loan,245,73.51,9.39,7.58,22.76,126.03,188.17,318.37
+Two-Wheeler,333,2.58,26.73,22.46,51.4,29.8,33.5,63.26
