@@ -1,0 +1,6 @@
+risk_grade,loans,avg_score,actual_default_pct,avg_pred_pd_pct,expected_loss_lakh
+G1 (Prime),152,603.2,5.92,1.9,12.38
+G2 (Low),320,573.4,7.19,4.92,50.45
+G3 (Moderate),337,551.0,14.54,10.03,82.22
+G4 (Elevated),295,529.4,23.39,18.99,129.96
+G5 (High),360,498.9,44.72,40.41,262.78
